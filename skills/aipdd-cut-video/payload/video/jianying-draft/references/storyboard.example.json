@@ -1,0 +1,23 @@
+[
+  {
+    "start": 12.4,
+    "duration": 4.5,
+    "text": "他以为这只是一次普通交易，却没发现对方早已布好陷阱。",
+    "mode": "narration",
+    "note": "hook"
+  },
+  {
+    "start": "00:01:08.200",
+    "duration": 3.8,
+    "text": "",
+    "mode": "original",
+    "note": "retain key dialogue"
+  },
+  {
+    "start": 95.0,
+    "duration": 5.2,
+    "text": "直到门被推开，他才明白真正的目标一直是自己。",
+    "mode": "narration",
+    "note": "payoff"
+  }
+]

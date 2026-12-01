@@ -1,0 +1,57 @@
+{
+  "_说明": "多模型聚合调用技能包统一配置。修改后无需改动任何技能文档，下次调用即生效。云平台配置 newapi/aipdd 的 apiKey 禁止回显到对话日志。",
+  "newapi": {
+    "baseUrl": "https://your-newapi.example.com",
+    "apiKey": "",
+    "pollSeconds": 10,
+    "timeoutSeconds": 900
+  },
+  "aipdd": {
+    "baseUrl": "https://api.aipdd.work",
+    "apiKey": "",
+    "pollSeconds": 5,
+    "timeoutSeconds": 900
+  },
+  "services": {
+    "comfyui": {
+      "name": "ComfyUI",
+      "host": "127.0.0.1",
+      "port": 8188,
+      "health_path": "/system_stats",
+      "startup": {
+        "working_dir": "",
+        "command": "python main.py",
+        "log_file": "/tmp/comfyui.log"
+      }
+    },
+    "ollama": {
+      "name": "Ollama",
+      "host": "127.0.0.1",
+      "port": 11434,
+      "health_path": "/api/tags",
+      "startup": {
+        "working_dir": "",
+        "command": "ollama serve",
+        "log_file": "/tmp/ollama.log"
+      }
+    }
+  },
+  "defaults": {
+    "comfyui": {
+      "width": 1024,
+      "height": 1024,
+      "steps": 20,
+      "cfg": 8,
+      "sampler_name": "euler",
+      "scheduler": "normal",
+      "denoise": 1,
+      "output_dir": "outputs"
+    },
+    "ollama": {
+      "stream": false,
+      "temperature": 0.7,
+      "num_predict": 2048
+    }
+  },
+  "workflows": []
+}

@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "通用视频剪辑技能包（视频剪辑AI助手 AIPDD），由三大技能包与双底座构成——①文案技能包（copywriting）：抖音文案提取（douyin-copywriter）、文案改写（copywrite-rewrite）；②音频技能包（audio）：文案转音频（text-to-speech，IndexTTS 口播音频）；③视频技能包（video）：视频混剪（video-mix-edit）、数字人口播（digital-human：对口型配音 / 数字人口播生成）、探店美食剪辑（shop-exploration）、口播剪辑（koubo-edit）、营销种草视频（marketing-promo：A-roll/B-roll 种草成片）、自动剪辑专家（auto-editor：一键成片/长转短/批量混剪方"
+}

@@ -1,0 +1,47 @@
+{
+  "project": "demo_short_drama_ep01",
+  "resolution": "1080x1920",
+  "ratio": "9:16",
+  "shots": [
+    {
+      "shot": 1,
+      "duration": 3.0,
+      "prompt": "雨夜街头，主角撑伞回头，霓虹倒影",
+      "source_placeholder": "assets/shot_01.mp4",
+      "transition": "fade",
+      "transition_duration": 0.5
+    },
+    {
+      "shot": 2,
+      "duration": 4.0,
+      "prompt": "主角快步走进便利店，门铃作响",
+      "source_placeholder": "assets/shot_02.mp4",
+      "transition": "slideleft",
+      "transition_duration": 0.6
+    },
+    {
+      "shot": 3,
+      "duration": 3.5,
+      "prompt": "店员抬眼，两人对视，气氛冷凝",
+      "source_placeholder": "assets/shot_03.mp4",
+      "transition": "circlecrop",
+      "transition_duration": 0.5
+    },
+    {
+      "shot": 4,
+      "duration": 5.0,
+      "prompt": "闪回：一年前同一家店，主角笑着重逢",
+      "source_placeholder": "assets/shot_04.mp4",
+      "transition": "wipeleft",
+      "transition_duration": 0.6
+    },
+    {
+      "shot": 5,
+      "duration": 4.0,
+      "prompt": "回到现实，主角放下伞，转身离开",
+      "source_placeholder": "assets/shot_05.mp4",
+      "transition": null,
+      "transition_duration": 0
+    }
+  ]
+}
